@@ -14,10 +14,10 @@ concurrency:
 
 jobs:
   semantic-pull-request-title:
-    uses: cccteam/github-workflows/.github/workflows/semantic-pull-request-title.yml@ce3b6a61c4b88c82d3c0c1760dc1a3f5a2731021 # v8.2.3
+    uses: cccteam/github-workflows/.github/workflows/semantic-pull-request-title.yml@49bbc675f8f892c72cd1120140c8a17383d6ed96 # v9.2.0
 
   golang-ci:
-    uses: cccteam/github-workflows/.github/workflows/golang-ci.yml@ce3b6a61c4b88c82d3c0c1760dc1a3f5a2731021 # v8.2.3
+    uses: cccteam/github-workflows/.github/workflows/golang-ci.yml@49bbc675f8f892c72cd1120140c8a17383d6ed96 # v9.2.0
     with:
       build-tags: '["", "dev,skipAuth"]'
       golangci-lint-version: "v2.14.0"
